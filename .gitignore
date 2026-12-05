@@ -7,3 +7,9 @@ __pycache__/
 
 # Course credentials handout (contains secrets from .env)
 credentials/
+
+# VSCode settings with endpoint key
+.vscode/settings.json
+fun
+# Models downloaded by flashrank in the RAG notebook
+chapter/06_rag/content/flashrank_models/

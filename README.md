@@ -118,13 +118,14 @@ Four notebooks, meant to be read in order:
 ### **06 - Retrieval-Augmented Generation (RAG)**
 `chapter/06_rag/`
 
-Three notebooks, one per RAG architecture, meant to be read in order:
+One notebook, `06_rag.ipynb`, on an excerpt of the EU AI Act (PDF):
 
-- **Part 1:** `06_1_two_step_rag.ipynb` - RAG fundamentals (`Document`s, loaders, text splitting, embeddings, vector stores), keyword search (BM25) vs. semantic search, and the simplest architecture: always retrieve, then generate
-- **Part 2:** `06_2_agentic_rag.ipynb` - wrapping retrieval as a tool and letting an LLM agent (`create_agent`) decide if, when, and how many times to retrieve
-- **Part 3:** `06_3_hybrid_rag.ipynb` - Corrective RAG as an explicit `StateGraph`: query rewriting, document relevance grading, and answer validation with a self-correcting retry loop
+- Loading a PDF and chunking it with LangChain's `RecursiveCharacterTextSplitter`
+- Keyword search (BM25) vs. semantic search (embeddings, with an embedding cache)
+- Reranking the combined candidates with a local cross-encoder (`flashrank`, runs on CPU)
+- Answering the same questions with each method to compare the results
 
-**Includes:** A real knowledge base of 500 customer tweets about airlines (with cached embeddings), reused and rebuilt across all three notebooks
+**Includes:** `content/ai_act_excerpt.pdf` (Chapters I-III and Annex III of Regulation (EU) 2024/1689)
 
 ---
 
